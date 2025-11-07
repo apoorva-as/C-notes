@@ -1,0 +1,1 @@
+//templetes is same as classes as in classes we make multiple classes for varable ,int, float,char but with the help of templates we can eaily write differnt clsses in same tamplet 

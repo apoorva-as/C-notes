@@ -1,0 +1,1 @@
+//normal introduction to competative programing
